@@ -40,3 +40,6 @@ Make sure you have:
 ```bash
 git clone https://github.com/aruninf/hotel-booking-app-ui.git
 cd hotel-booking-app-ui
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
